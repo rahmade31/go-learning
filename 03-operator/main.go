@@ -25,13 +25,6 @@ func main() {
 	fmt.Println("a > b  :", a > b)  // true
 	fmt.Println("a <= b :", a <= b) // false
 
-	// --- Operator logika ---
-	sukaBuku := true
-	sukaFilm := false
-	fmt.Println("sukaBuku && sukaFilm :", sukaBuku && sukaFilm) // false
-	fmt.Println("sukaBuku || sukaFilm :", sukaBuku || sukaFilm) // true
-	fmt.Println("!sukaBuku            :", !sukaBuku)            // false
-
 	// --- Operator penugasan ---
 	nilai := 10
 	nilai += 5 // nilai = 15

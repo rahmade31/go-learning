@@ -15,5 +15,5 @@ func main() {
 	} else {
 		fmt.Println("Sisa 0")
 	}
-cd
+
 }
