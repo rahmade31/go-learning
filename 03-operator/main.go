@@ -36,4 +36,11 @@ func main() {
 	depan, belakang := "Budi", "Santoso"
 	namaLengkap := depan + " " + belakang
 	fmt.Println("Nama lengkap :", namaLengkap)
+
+
+	// --- Operator perbandingan ---
+	fmt.Println("a == b :", a == b) // false
+	fmt.Println("a != b :", a != b) // true
+	fmt.Println("a > b  :", a > b)  // true
+	fmt.Println("a <= b :", a <= b) // false
 }
