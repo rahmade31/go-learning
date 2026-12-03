@@ -6,6 +6,9 @@ func main() {
 	counter := 4
 
 	for counter <= 9 {
+		if counter  == 5 {
+			break
+		}
 		fmt.Println("Looping data berikut", counter)
 		counter++
 	}
