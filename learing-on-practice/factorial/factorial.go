@@ -1,6 +1,6 @@
 package main
 
-import "fmt"
+import ("fmt")
 
 func factorialLoop(value int) int {
 	result := 1
@@ -20,7 +20,7 @@ func factorialRecursive(value int) int {
 
 }
 
-func main() {}
+func main() {
 	fmt.Println(factorialLoop(10))
 	fmt.Println(factorialRecursive(10))
 }
