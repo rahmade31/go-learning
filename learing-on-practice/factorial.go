@@ -20,9 +20,7 @@ func factorialRecursive(value int) int {
 
 }
 
-func main() {
-	result := 10 * 9 * 8 * 7 * 6 * 5 * 4 * 3 * 2 * 1
-	fmt.Println(result)
+func main() {}
 	fmt.Println(factorialLoop(10))
 	fmt.Println(factorialRecursive(10))
 }
