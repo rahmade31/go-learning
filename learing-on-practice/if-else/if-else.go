@@ -3,6 +3,14 @@ package main
 import "fmt"
 
 func main(){
-	fmt.Println ("testing")
-		fmt.Println ("testing")	fmt.Println ("testing")	fmt.Println ("testing")	fmt.Println ("testing")	fmt.Println ("testing")
+	// --- switch ---
+	hari := "Minggu"
+	switch hari {
+	case "Senin":
+		fmt.Println("Awal pekan")
+	case "Sabtu", "Minggu":
+		fmt.Println("Akhir pekan")
+	default:
+		fmt.Println("Hari biasa")
+	}
 }
