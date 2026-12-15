@@ -78,4 +78,16 @@ func main() {
 	fmt.Println("counter()         =", counter()) // 1
 	fmt.Println("counter()         =", counter()) // 2
 	fmt.Println("counter()         =", counter()) // 3
+
+	// --- Variadic ---
+	// Menerima banyak angka (angka ...int).
+	func jumlahkan(angka ...int) int {
+		total := 0
+		for _, n := range angka {
+			total += n
+		}
+		return total
+	}
+
+
 }
