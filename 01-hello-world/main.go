@@ -33,6 +33,10 @@ func main() {
 	const (
 		work           string = "Piranti Digital Solusindo"
 		office_address string = "Kembangan Beji"
+
+	const (
+		work           string = "Piranti Digital Solusindo"
+		office_address string = "Kembangan Beji"
 	)
 
 	fmt.Println(firstname)
