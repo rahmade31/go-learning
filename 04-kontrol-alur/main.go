@@ -70,4 +70,15 @@ func main() {
 		fmt.Println("  ", i)
 	}
 
+	// --- switch ---
+	hari := "Minggu"
+	switch hari {
+	case "Senin":
+		fmt.Println("Awal pekan")
+	case "Sabtu", "Minggu":
+		fmt.Println("Akhir pekan")
+	default:
+		fmt.Println("Hari biasa")
+	}
+
 }
